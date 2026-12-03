@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>Ben Lamberton</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Ben Lamberton, IT leader in end-user computing, service delivery and M&A integration. Pennsylvania.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -10,9 +15,7 @@
    COLOUR white and black, one mint field holding the picture; night black, mint as ink
    TYPE Space Grotesk 700 display + Inter text
    LAYOUT laptop: name and pitch across the top, mint band with the climb full width, figures row; phone: stacked in that order */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d0c);--ink:light-dark(#0b0d0c,#eef6f1);--soft:light-dark(#4a524e,#a9b8b0);--line:light-dark(#dfe4e1,#26302b);--mint:light-dark(#b8f5d0,#123524);--mintInk:light-dark(#0b0d0c,#b8f5d0);--deep:light-dark(#0b0d0c,#b8f5d0);--onDeep:light-dark(#ffffff,#0b0d0c)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#0b0d0c;--soft:#4a524e;--line:#dfe4e1;--mint:#b8f5d0;--mintInk:#0b0d0c;--deep:#0b0d0c;--onDeep:#ffffff}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
@@ -78,6 +81,8 @@ footer{font-size:14px;color:var(--soft)}
 @media(max-width:860px){.hero,.sec,.contact .wrap{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.wins,.skills,.certs{grid-template-columns:minmax(0,1fr)}nav ul{font-size:14px;gap:4px 14px}}
 </style>
+</head>
+<body>
 
 <div class="band" style="padding-block:0">
   <div class="wrap">
@@ -274,3 +279,5 @@ const skills=[
 document.getElementById('skillgrid').innerHTML=skills.map(k=>`<div><h3>${esc(k.h)}</h3><ul class="tags">${k.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 }
 </script>
+</body>
+</html>
