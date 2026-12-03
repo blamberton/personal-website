@@ -1,0 +1,276 @@
+<title>Ben Lamberton</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Ben Lamberton, IT leader in end-user computing, service delivery and M&A integration. Pennsylvania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, credible personal site for hiring managers and recruiters
+   IDEA a career ladder: 18 years climbing seven rungs at one company through four deals
+   PICTURE stepped climb at true time scale, merger and acquisition markers on top
+   COLOUR white and black, one mint field holding the picture; night black, mint as ink
+   TYPE Space Grotesk 700 display + Inter text
+   LAYOUT laptop: name and pitch across the top, mint band with the climb full width, figures row; phone: stacked in that order */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d0c);--ink:light-dark(#0b0d0c,#eef6f1);--soft:light-dark(#4a524e,#a9b8b0);--line:light-dark(#dfe4e1,#26302b);--mint:light-dark(#b8f5d0,#123524);--mintInk:light-dark(#0b0d0c,#b8f5d0);--deep:light-dark(#0b0d0c,#b8f5d0);--onDeep:light-dark(#ffffff,#0b0d0c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:18px}
+nav .me{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--soft)}
+nav ul a:hover{color:var(--ink);text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-top:8px}
+.hero h1{font-size:clamp(36px,5.2vw,56px);font-weight:700}
+.hero .role{font-size:clamp(18px,1.8vw,21px);margin:14px 0 0;color:var(--soft);max-width:34em}
+.hero p.sum{margin:0;max-width:62ch;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--deep);color:var(--onDeep);border-color:var(--deep)}
+.btn:hover{opacity:.85}
+.btn:focus-visible{outline:3px solid var(--mintInk);outline-offset:2px}
+.climb{background:var(--mint);color:var(--mintInk)}
+.climb h2{font-size:clamp(22px,2.4vw,28px);max-width:28em}
+.climb .note{margin:6px 0 0;font-size:15px}
+.fig{position:relative;height:clamp(260px,32vw,360px);margin-top:20px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:13px Inter,sans-serif;fill:currentColor}
+.ladder{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px 28px;font-size:14px}
+.ladder li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:baseline}
+.ladder b{font-family:"Space Grotesk",sans-serif;font-size:15px}
+.ladder span.y{display:block;opacity:.75}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:24px 32px;border-bottom:1px solid var(--line)}
+.figs div{border-top:2px solid var(--ink);padding-top:12px}
+.figs strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,3.4vw,40px);line-height:1;white-space:nowrap}
+.figs span{display:block;margin-top:8px;font-size:15px;color:var(--soft)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:20px 48px;border-bottom:1px solid var(--line)}
+.sec>h2{font-size:clamp(24px,2.6vw,32px)}
+.wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.wins h3{font-size:19px;margin-bottom:6px}
+.wins p{margin:0;color:var(--soft)}
+.job{padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.job:last-child{border:0;margin:0;padding:0}
+.job header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.job h3{font-size:20px}
+.job .when{color:var(--soft);font-size:15px;white-space:nowrap}
+.job ul{margin:10px 0 0;padding-left:1.1em}
+.job li{margin:6px 0}
+.co{margin:0 0 26px;color:var(--soft)}
+.co b{color:var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px}
+.skills h3{font-size:17px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:14px}
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px}
+.certs b{display:block}
+.certs span{color:var(--soft);font-size:15px}
+.contact{background:var(--deep);color:var(--onDeep)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.contact h2{font-size:clamp(28px,3.6vw,44px)}
+.contact p{margin:12px 0 0;opacity:.85;max-width:40em}
+.contact .mail{font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:700;overflow-wrap:anywhere}
+.contact .btn{border-color:var(--onDeep);color:var(--onDeep);margin-top:14px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.hero,.sec,.contact .wrap{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wins,.skills,.certs{grid-template-columns:minmax(0,1fr)}nav ul{font-size:14px;gap:4px 14px}}
+</style>
+
+<div class="band" style="padding-block:0">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="me" href="#top">Ben Lamberton</a>
+      <ul>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<header class="band" id="top" style="padding-top:12px">
+  <div class="wrap hero">
+    <div>
+      <h1>Ben Lamberton</h1>
+      <p class="role">IT leader for end-user computing, service delivery and M&amp;A integration. Based in Pennsylvania and open to IT leadership roles.</p>
+    </div>
+    <div>
+      <p class="sum">18 years in IT, promoted from frontline support to Senior Manager as Snyder's of Hanover grew into Snyder's-Lance and was acquired by Campbell's. I run the technology people use every day, from the laptop on their desk to the service desk they call, and I like fixing problems at their source.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:ben@benlamberton.com">Email me</a>
+        <a class="btn" href="#experience">See experience</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band climb" aria-labelledby="climb-h">
+  <div class="wrap">
+    <h2 id="climb-h">Seven roles in 18 years, through one merger and three acquisitions</h2>
+    <p class="note">Each step is a promotion, drawn to scale from Nov 2007 to Jul 2026.</p>
+    <div class="fig" id="fig" role="img" aria-label="Career steps from Route Support Specialist in 2007 to Senior Manager, Enterprise Support in 2024, with the Lance merger in 2010, Diamond Foods in 2016, Campbell's in 2018 and Sovos Brands in 2024 marked."></div>
+    <ol class="ladder" id="ladder"></ol>
+  </div>
+</section>
+
+<section class="band" aria-label="Scale of work">
+  <div class="wrap figs">
+    <div><strong>~8,000</strong><span>Windows PCs across North America</span></div>
+    <div><strong>10,000+</strong><span>mobile lines: phones, field iPads and distributor tablets</span></div>
+    <div><strong>~$4M</strong><span>yearly end-user hardware and mobility budgets</span></div>
+    <div><strong>400+</strong><span>Canon multifunction printers on one platform</span></div>
+  </div>
+</section>
+
+<section class="band" id="results">
+  <div class="wrap sec">
+    <h2>Selected results</h2>
+    <div class="wins">
+      <div><h3>Cut laptop cost 22%</h3><p>Ran a PC vendor evaluation and reverse auction with Purchasing. Moved the standard from Lenovo to Dell Copilot+ PCs with factory Autopilot setup, taking a standard laptop from $1,150 to $900, monitors down 27% and docks down 19%.</p></div>
+      <div><h3>Imaging to Autopilot</h3><p>Moved PC deployment for a fleet of about 8,000 from traditional SCCM imaging to Windows Autopilot, owning the user experience, Intune setup, documentation and onsite support process.</p></div>
+      <div><h3>Three acquisitions integrated</h3><p>Led end-user device integration for Diamond Foods (2016–17), Snyder's-Lance into Campbell's (from 2018) and Sovos Brands (2024–25), including hands-on migrations at dozens of US sites.</p></div>
+      <div><h3>Two service desk handovers</h3><p>Moved Snyder's-Lance from an in-house desk to Campbell's outsourced model with DXC, then moved the 24/7 desk from DXC to HCL during a company-wide provider change.</p></div>
+      <div><h3>Asset tracking built twice</h3><p>Built device asset tracking from the ground up, first in Microsoft SCSM and Provance, then in ServiceNow for the combined company.</p></div>
+      <div><h3>Places people walk up to</h3><p>Opened Tech Lounges at Hanover, Charlotte and Norwalk, renovated the Camden HQ lounge, and turned an unused print center into an IT lab that became the hub for large device builds.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap sec">
+    <h2>Experience</h2>
+    <div>
+      <p class="co"><b>The Campbell's Company</b> (formerly Snyder's-Lance and Snyder's of Hanover) · Camden, NJ and Hanover, PA · Nov 2007 to Jul 2026</p>
+      <div id="jobs"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap sec">
+    <h2>Skills</h2>
+    <div class="skills" id="skillgrid"></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="cert-h">
+  <div class="wrap sec">
+    <h2 id="cert-h">Education and certifications</h2>
+    <ul class="certs">
+      <li><b>B.A., Information Systems</b><span>Susquehanna University, 2003</span></li>
+      <li><b>Certified Hardware Asset Management Professional (CHAMP)</b><span>IAITAM, 2017, recertified 2025</span></li>
+      <li><b>Microsoft Certified: Azure Fundamentals (AZ-900)</b><span>2025</span></li>
+      <li><b>HDI Desktop Support Manager (HDI-DSM)</b><span>2013</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm looking for my next IT leadership role. If you're hiring, or know someone who is, I'd be glad to hear from you.</p>
+    </div>
+    <div>
+      <div class="mail">ben@benlamberton.com</div>
+      <a class="btn" href="mailto:ben@benlamberton.com">Send an email</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:20px">
+  <div class="wrap">© 2026 Ben Lamberton · Pennsylvania</div>
+</footer>
+
+<script>
+{
+const roles=[
+  {t:"Route Support Specialist",s:2007.85,e:2008.5,y:"2007–2008"},
+  {t:"Tech Support Specialist, Levels 1–3",s:2008.5,e:2012.5,y:"2008–2012"},
+  {t:"Desktop Support Specialist",s:2012.5,e:2014.5,y:"2012–2014"},
+  {t:"Desktop Support Supervisor",s:2014.5,e:2018.92,y:"2014–2018"},
+  {t:"Service Delivery Manager, Modern Workforce Technology",s:2018.92,e:2021.1,y:"Dec 2018 – Feb 2021"},
+  {t:"Senior Manager, Modern Device Platforms",s:2021.1,e:2024.0,y:"Feb 2021 – Jan 2024"},
+  {t:"Senior Manager, Enterprise Support",s:2024.0,e:2026.55,y:"Jan 2024 – Jul 2026"}
+];
+const deals=[
+  {x:2010.9,l:"Lance merger",s:"Lance"},
+  {x:2016.15,l:"Diamond Foods",s:"Diamond"},
+  {x:2018.25,l:"Campbell's",s:"Campbell's"},
+  {x:2024.2,l:"Sovos Brands",s:"Sovos"}
+];
+document.getElementById('ladder').innerHTML=roles.map((r,i)=>`<li><b>${i+1}</b><div>${r.t}<span class="y">${r.y}</span></div></li>`).join('');
+
+const s=document.getElementById('fig');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;
+  if(!W||!H)return;
+  const narrow=W<560,m={l:4,r:4,t:narrow?44:50,b:26};
+  const x0=2007.5,x1=2026.8;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r);
+  const Y=i=>H-m.b-(i+1)/roles.length*(H-m.t-m.b);
+  let d=`M${X(roles[0].s)},${H-m.b}`;
+  roles.forEach((r,i)=>{d+=` L${X(r.s)},${Y(i)} L${X(r.e)},${Y(i)}`});
+  d+=` L${X(roles[6].e)},${H-m.b} Z`;
+  let g=`<path d="${d}" fill="currentColor" opacity=".9"/>`;
+  roles.forEach((r,i)=>{
+    const cx=X(r.s)+12,cy=Y(i)+16;
+    g+=`<text x="${cx}" y="${cy}" style="fill:var(--mint);font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:14px">${i+1}</text>`;
+  });
+  deals.forEach((k,i)=>{
+    const x=X(k.x),row=i%2,ty=row?m.t-24:m.t-8;
+    const anchor=x>W-90?'end':x<60?'start':'middle';
+    g+=`<line x1="${x}" x2="${x}" y1="${ty+6}" y2="${H-m.b}" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity=".55"/>`;
+    g+=`<text x="${x}" y="${ty}" text-anchor="${anchor}" font-weight="600">${narrow?k.s:k.l}</text>`;
+  });
+  const ticks=narrow?[2008,2014,2020,2026]:[2008,2010,2012,2014,2016,2018,2020,2022,2024,2026];
+  ticks.forEach(t=>{g+=`<text x="${X(t)}" y="${H-6}" text-anchor="${t===2026?'end':'middle'}" opacity=".8">${t}</text>`});
+  g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="currentColor"/>`;
+  s.innerHTML=`<svg width="${W}" height="${H}" aria-hidden="true">${g}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const jobs=[
+  {t:"Senior Manager, Enterprise Support",w:"Jan 2024 – Jul 2026",b:[
+    "Led the 24/7 outsourced Level 1 Service Desk and the in-house Corporate Site Support team across Camden NJ, Hanover PA, Charlotte NC, Norwalk CT and Mississauga ON.",
+    "Managed about $4M a year in end-user technology: $3M for PC hardware and about $1M for corporate iPhones and field sales iPads.",
+    "Led a PC vendor evaluation and reverse auction that moved the standard to Dell Copilot+ PCs with factory Autopilot setup and asset tagging, cutting laptop cost 22%, monitors 27% and docks 19%.",
+    "Moved the outsourced Service Desk from DXC to HCL during Campbell's company-wide managed service provider change.",
+    "Led end-user device integration for the Sovos Brands acquisition (Rao's, Noosa, Michael Angelo's).",
+    "Ran a mobile program of about 3,300 phone lines, 600 field sales iPads and 7,000 distributor tablet lines, and was lead technical advisor in contract talks with Verizon and AT&T.",
+    "Opened walk-up Tech Lounges at Hanover, Charlotte and Norwalk and renovated the Camden HQ lounge with a technician lab."]},
+  {t:"Senior Manager, Modern Device Platforms",w:"Feb 2021 – Jan 2024",b:[
+    "Owned deployment, software delivery and updates for about 8,000 Windows PCs using SCCM, Intune, Nexthink and 1E, partnering with Security on Zscaler and CrowdStrike.",
+    "Moved PC deployment from SCCM imaging to Windows Autopilot.",
+    "Implemented Microsoft SSO for macOS, enabling near zero-touch Mac deployment, and replaced Windows tablets with near zero-touch iPhone and iPad deployments for several business groups.",
+    "Managed 400+ Canon multifunction printers and consolidated printing onto uniFLOW Online.",
+    "Turned an unused print center into an IT lab where offshore SCCM and Intune teams tested on real hardware; it became the hub for large device builds and shipments across Campbell's."]},
+  {t:"Service Delivery Manager, Modern Workforce Technology",w:"Dec 2018 – Feb 2021",b:[
+    "Led end-user device integration of Snyder's-Lance into Campbell's: designed the process, wrote scripts to bridge both networks until accounts merged, and ran migrations at dozens of US sites and for remote field staff.",
+    "Moved Snyder's-Lance from an in-house service desk to Campbell's outsourced model with DXC.",
+    "Built end-user device asset tracking in ServiceNow from the ground up.",
+    "Took ownership of the combined company's PC hardware and mobility budgets: forecasting, device selection, standards and procurement."]},
+  {t:"Desktop Support Supervisor, Snyder's-Lance",w:"2014 – 2018",b:[
+    "Led end-user device integration for the Diamond Foods acquisition (2016–2017).",
+    "Built device asset tracking in Microsoft Service Manager (SCSM) and Provance.",
+    "Managed PC procurement, device standards and hardware vendor relationships, plus company mobile devices and carrier relationships with Verizon and AT&T."]},
+  {t:"Earlier roles, Snyder's of Hanover and Snyder's-Lance",w:"2007 – 2014",b:[
+    "Desktop Support Specialist (2012–2014), Tech Support Specialist Levels 1–3 (2008–2012) and Route Support Specialist (2007–2008).",
+    "Helped build the formal IT service management structure after the 2010 Lance merger."]}
+];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><header><h3>${esc(j.t)}</h3><span class="when">${esc(j.w)}</span></header><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+
+const skills=[
+  {h:"Leadership",i:["IT service delivery","Outsourced service desk and MSP management","Multi-site support teams","Vendor and contract negotiation","M&A IT integration","ITSM and IT asset management"]},
+  {h:"Platforms",i:["Microsoft Intune","Windows Autopilot","SCCM / ConfigMgr","Nexthink","1E","ServiceNow","SCSM / Provance","macOS and iOS MDM","Microsoft SSO for macOS","Canon uniFLOW Online","Zscaler","CrowdStrike"]},
+  {h:"Vendors and carriers",i:["Dell","Lenovo","Apple","CDW","SHI","Verizon","AT&T","T-Mobile","Canon","DXC","HCL"]}
+];
+document.getElementById('skillgrid').innerHTML=skills.map(k=>`<div><h3>${esc(k.h)}</h3><ul class="tags">${k.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
