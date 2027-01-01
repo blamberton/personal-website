@@ -248,12 +248,15 @@ const jobs=[
     "Moved the outsourced Service Desk from DXC to HCL during Campbell's company-wide managed service provider change.",
     "Led end-user device integration for the Sovos Brands acquisition (Rao's, Noosa, Michael Angelo's).",
     "Ran a mobile program of about 3,300 phone lines, 600 field sales iPads and 7,000 distributor tablet lines, and was lead technical advisor in contract talks with Verizon and AT&T.",
+    "Stayed hands-on as a technical lead across end-user platforms while managing support operations.",
+    "Implemented Platform SSO for macOS through Intune in 2026: Macs enroll during Setup Assistant with the user's Microsoft Entra ID (Azure AD) credentials, with account naming, the local admin account and core apps configured automatically.",
+    "Consolidated 400+ Canon multifunction printers onto uniFLOW Online (2025–2026).",
     "Opened walk-up Tech Lounges at Hanover, Charlotte and Norwalk and renovated the Camden HQ lounge with a technician lab."]},
   {t:"Senior Manager, Modern Device Platforms",w:"Feb 2021 – Jan 2024",b:[
     "Owned deployment, software delivery and updates for about 8,000 Windows PCs using SCCM, Intune, Nexthink and 1E, partnering with Security on Zscaler and CrowdStrike.",
     "Moved PC deployment from SCCM imaging to Windows Autopilot.",
-    "Implemented Microsoft SSO for macOS, enabling near zero-touch Mac deployment, and replaced Windows tablets with near zero-touch iPhone and iPad deployments for several business groups.",
-    "Managed 400+ Canon multifunction printers and consolidated printing onto uniFLOW Online.",
+    "Replaced Windows tablets and laptops with near zero-touch iPhone and iPad deployments for several business groups.",
+    "Managed 400+ Canon multifunction printers.",
     "Turned an unused print center into an IT lab where offshore SCCM and Intune teams tested on real hardware; it became the hub for large device builds and shipments across Campbell's."]},
   {t:"Service Delivery Manager, Modern Workforce Technology",w:"Dec 2018 – Feb 2021",b:[
     "Led end-user device integration of Snyder's-Lance into Campbell's: designed the process, wrote scripts to bridge both networks until accounts merged, and ran migrations at dozens of US sites and for remote field staff.",
@@ -273,7 +276,7 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><hea
 
 const skills=[
   {h:"Leadership",i:["IT service delivery","Outsourced service desk and MSP management","Multi-site support teams","Vendor and contract negotiation","M&A IT integration","ITSM and IT asset management"]},
-  {h:"Platforms",i:["Microsoft Intune","Windows Autopilot","SCCM / ConfigMgr","Nexthink","1E","ServiceNow","SCSM / Provance","macOS and iOS MDM","Microsoft SSO for macOS","Canon uniFLOW Online","Zscaler","CrowdStrike"]},
+  {h:"Platforms",i:["Microsoft Intune","Windows Autopilot","SCCM / ConfigMgr","Nexthink","1E","ServiceNow","SCSM / Provance","macOS and iOS MDM","Platform SSO for macOS","Canon uniFLOW Online","Zscaler","CrowdStrike"]},
   {h:"Vendors and carriers",i:["Dell","Lenovo","Apple","CDW","SHI","Verizon","AT&T","T-Mobile","Canon","DXC","HCL"]}
 ];
 document.getElementById('skillgrid').innerHTML=skills.map(k=>`<div><h3>${esc(k.h)}</h3><ul class="tags">${k.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
